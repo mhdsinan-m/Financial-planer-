@@ -1,0 +1,6 @@
+{
+  "name": "Daily Finance",
+  "description": "Professional offline daily financial planner and budget tracker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
